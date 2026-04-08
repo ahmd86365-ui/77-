@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280"> 
+    <title>وزارة الخارجية والمغتربين - الجمهورية العربية السورية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --mofa-gold: #c5a059; --dark-bg: #020609; --card-bg: rgba(20, 20, 10, 0.7); }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { height: 100%; overflow: hidden; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--dark-bg); color: #fff; display: flex; flex-direction: column; }
+        .page-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;
+            background: linear-gradient(rgba(2, 6, 9, 0.6), rgba(2, 6, 9, 0.8)), url('background.PNG'); 
+            background-size: cover; background-position: center; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 15px 6%; 
+                 background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(10px); border-bottom: 2px solid var(--mofa-gold); }
+        .logo-area { display: flex; align-items: center; gap: 15px; }
+        .logo-area h1 { font-size: 1.5rem; font-weight: 900; }
+        .logo-area span { color: var(--mofa-gold); font-size: 0.8rem; font-weight: bold; }
+        .auth-btns { display: flex; gap: 10px; }
+        .btn-auth { padding: 8px 25px; border-radius: 5px; text-decoration: none; font-weight: 800; transition: 0.3s; }
+        .login { background: var(--mofa-gold); color: #000; }
+        .register { border: 1px solid var(--mofa-gold); color: var(--mofa-gold); }
+        .btn-auth:hover { background: #fff; color: #000; transform: scale(1.05); }
+        .main-container { flex: 1; padding: 40px 6%; display: flex; flex-direction: column; }
+        .hero-text { margin-bottom: 30px; border-right: 6px solid var(--mofa-gold); padding-right: 20px; }
+        .hero-text h2 { font-size: 2.3rem; font-weight: 900; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .s-card { background: var(--card-bg); border: 1px solid rgba(197, 160, 89, 0.2);
+                  padding: 25px; border-radius: 12px; text-decoration: none; color: #fff; transition: 0.3s; backdrop-filter: blur(5px); }
+        .s-card:hover { border-color: var(--mofa-gold); background: rgba(197, 160, 89, 0.1); transform: translateY(-8px); }
+        .s-card i { font-size: 2.2rem; color: var(--mofa-gold); margin-bottom: 15px; display: block; }
+        .s-card h3 { font-size: 1.3rem; margin-bottom: 10px; font-weight: 700; }
+        .s-card p { font-size: 0.9rem; color: #ccc; line-height: 1.5; }
+        footer { background: rgba(0, 0, 0, 0.8); padding: 15px 6%; text-align: center; border-top: 1px solid var(--mofa-gold); }
+    </style>
+</head>
+<body>
+    <div class="page-bg"></div>
+    <header>
+        <div class="auth-btns">
+            <a href="login_mofa.php" class="btn-auth login">تسجيل الدخول</a>
+            <a href="register_mofa.php" class="btn-auth register">فتح حساب</a>
+        </div>
+        <div class="logo-area">
+            <div style="text-align: left;"><h1>وزارة الخارجية</h1><span>MINISTRY OF FOREIGN AFFAIRS</span></div>
+            <img src="logo.png" height="60">
+        </div>
+    </header>
+    <div class="main-container">
+        <div class="hero-text"><h2>بوابة الخدمات القنصلية والمغتربين</h2><p>تواصل مع الوطن من أي مكان في العالم عبر خدماتنا الرقمية المتكاملة.</p></div>
+        <div class="services-grid">
+            <a href="consular_auth.html" class="s-card"><i class="fas fa-stamp"></i><h3>التصديق القنصلي</h3><p>تصديق الوثائق والشهادات والمحررات الرسمية إلكترونياً.</p></a>
+            <a href="passport_mofa.html" class="s-card"><i class="fas fa-passport"></i><h3>شؤون الجوازات</h3><p>خدمات تجديد الجوازات للسوريين في الخارج وتتبع طلباتهم.</p></a>
+            <a href="expat_affairs.html" class="s-card"><i class="fas fa-users-cog"></i><h3>خدمات المغتربين</h3><p>خدمات التجنيد، تسوية الأوضاع، وتسجيل الوقوعات المدنية في الخارج.</p></a>
+            <a href="visa_official.html" class="s-card"><i class="fas fa-handshake"></i><h3>التأشيرات الدبلوماسية</h3><p>طلبات تأشيرات الدخول للوفود الرسمية والمنظمات الدولية.</p></a>
+            <a href="legal_aid.html" class="s-card"><i class="fas fa-balance-scale"></i><h3>الحماية القانونية</h3><p>تقديم الدعم والمساعدة القانونية للمواطنين السوريين خارج القطر.</p></a>
+        </div>
+    </div>
+    <footer>© 2026 وزارة الخارجية والمغتربين - الجمهورية العربية السورية</footer>
+</body>
+</html>
